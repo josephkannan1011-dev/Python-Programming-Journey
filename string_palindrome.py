@@ -1,0 +1,3 @@
+
+def palindrome(text):
+    text = 
