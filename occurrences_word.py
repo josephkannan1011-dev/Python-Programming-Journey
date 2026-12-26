@@ -7,11 +7,11 @@ def count_occurrences_word(filename,specific_word):
                 lower_case = i.lower()
                 content = lower_case.split()
                 count += content.count(specific_word)
-                print(count)
+            return count
     except FileNotFoundError:
         print(f"{filename} file does not exists")
 
 specific_word = input("Enter a word:")
 word = specific_word.lower()
-count_occurrences_word("sample.txt",word)
+print(count_occurrences_word("sample.txt",word))
 
